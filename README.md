@@ -15,4 +15,4 @@
 
 **Bezpieczeństwo.** Program działa lokalnie na jednym komputerze. Tokeny są zaszyfrowane mechanizmem Windows DPAPI i nie są udostępniane innym podmiotom.
 
-**Kontakt:** TWOJ-EMAIL
+**Kontakt:** kontakt@emkano.pl
